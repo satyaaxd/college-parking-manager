@@ -277,3 +277,7 @@ Follow this step-by-step checklist to demonstrate all features during your prese
 
 - Refer to [USER_GUIDE.md](USER_GUIDE.md) for a comprehensive operator manual, UI navigation, step-by-step entry/exit workflows, validation rules, and error recovery instructions.
 - Refer to the companion file [VIVA_QUESTIONS.md](VIVA_QUESTIONS.md) for 15 in-depth interview questions covering Java OOP concepts, JDBC architecture, SQL normalization (1NF-3NF), ACID transactions, and Swing threading.
+
+## Source checkout
+
+Build the Java application from `pom.xml`. The GitHub checkout contains source and SQL scripts. Run the build steps above to generate the JAR locally.
