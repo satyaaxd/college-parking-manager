@@ -1,0 +1,58 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.built-jar-path
+
+### VS Code ###
+.vscode/
+
+### Local tool caches ###
+.maven/
+*.log
+
+# Local configuration and generated files
+.DS_Store
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+node_modules/
+venv/
+.venv/
+__pycache__/
+.dart_tool/
+build/
+dist/
+target/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.pem
+*.key
+*.keystore
